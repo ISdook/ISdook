@@ -1,0 +1,32 @@
+<img src="assets/banner.png" width="100%" alt="Hey, I'm Sdook. Professional vibe coder. It works, don't ask me how.">
+
+### I build with
+
+<img src="assets/builds.png" height="32" alt="Rust, TypeScript, C#, C++">
+
+### My apps
+
+<details open>
+<summary><b>AniTrack</b></summary>
+<br>
+<a href="https://github.com/ISdook/anitrack/releases/latest"><img src="assets/anitrack.png" width="100%" alt="Download AniTrack: Track your anime, manga and TV in one Windows app."></a>
+</details>
+
+<details>
+<summary><b>plume</b></summary>
+<br>
+<a href="https://github.com/ISdook/plume/releases/latest"><img src="assets/plume.png" width="100%" alt="Download plume: Light replacement for Logitech G HUB. Unofficial."></a>
+</details>
+
+<details>
+<summary><b>LiteDock</b></summary>
+<br>
+<a href="https://github.com/ISdook/LiteDock/releases/latest"><img src="assets/litedock.png" width="100%" alt="Download LiteDock: Light replacement for the Mirabox Stream Dock app."></a>
+</details>
+
+<details>
+<summary><b>Emotes Downloader</b></summary>
+<br>
+<a href="https://github.com/ISdook/emotes-downloader/releases/latest"><img src="assets/emotes.png" width="100%" alt="Download Emotes Downloader: Turns 7TV emotes into Discord emoji and stickers."></a>
+</details>
+
