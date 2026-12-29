@@ -1,4 +1,4 @@
-<img src="assets/banner.png" width="100%" alt="Hey, I'm Sdook. Professional vibe coder. It works, don't ask me how.">
+<a href="https://github.com/ISdook"><img src="assets/banner.png" width="100%" alt="Hey, I'm Sdook. Professional vibe coder. It works, don't ask me how."></a>
 
 ### I build with
 
