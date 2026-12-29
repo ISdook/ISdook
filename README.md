@@ -2,7 +2,10 @@
 
 ### I build with
 
-<img src="assets/builds.png" height="32" alt="Rust, TypeScript, C#, C++">
+<a href="https://github.com/ISdook?tab=repositories&language=rust"><img src="assets/lang-rust.png" height="34" alt="Rust"></a>
+<a href="https://github.com/ISdook?tab=repositories&language=typescript"><img src="assets/lang-typescript.png" height="34" alt="TypeScript"></a>
+<a href="https://github.com/ISdook?tab=repositories&language=c%23"><img src="assets/lang-csharp.png" height="34" alt="C#"></a>
+<a href="https://github.com/ISdook?tab=repositories&language=c%2B%2B"><img src="assets/lang-cpp.png" height="34" alt="C++"></a>
 
 ### My apps
 
