@@ -17,6 +17,12 @@
 </details>
 
 <details>
+<summary><b>Shiori</b></summary>
+<br>
+<a href="https://github.com/ISdook/shiori/releases/latest"><img src="assets/shiori.png" width="100%" alt="Download Shiori: A manga reader for Windows that keeps your place."></a>
+</details>
+
+<details>
 <summary><b>plume</b></summary>
 <br>
 <a href="https://github.com/ISdook/plume/releases/latest"><img src="assets/plume.png" width="100%" alt="Download plume: Light replacement for Logitech G HUB. Unofficial."></a>
